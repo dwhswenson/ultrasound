@@ -30,15 +30,15 @@
     "@esbuild/darwin-x64": "^0.28.2",
     "@esbuild/linux-arm64": "^0.28.2",
     "@esbuild/linux-x64": "^0.28.2",
-    "@rollup/rollup-darwin-arm64": "^4.69.3",
-    "@rollup/rollup-darwin-x64": "^4.69.3",
-    "@rollup/rollup-linux-arm64-gnu": "^4.69.3",
-    "@rollup/rollup-linux-x64-gnu": "^4.69.3"
+    "@rollup/rollup-darwin-arm64": "^5.2.1",
+    "@rollup/rollup-darwin-x64": "^5.2.1",
+    "@rollup/rollup-linux-arm64-gnu": "^5.2.1",
+    "@rollup/rollup-linux-x64-gnu": "^5.2.1"
   },
   "dependencies": {
-    "@astrojs/mdx": "^8.1.6",
-    "@ffmpeg/ffmpeg": "^0.12.15",
-    "@ffmpeg/util": "^0.12.2",
+    "@astrojs/mdx": "^8.2.1",
+    "@ffmpeg/ffmpeg": "^0.13.0",
+    "@ffmpeg/util": "^0.13.0",
     "astro": "^7.4.14",
     "tslib": "^2.9.1",
     "uplot": "^1.6.32"
